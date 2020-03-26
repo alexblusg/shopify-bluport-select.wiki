@@ -76,7 +76,7 @@
 
 # Step 8
 * In your 'Settings', go to 'Checkout' and find 'Additional scripts' under 'Order processing'
-* Copy the code from here https://www.codepile.net/raw/ylyaPDlo.html and paste it in 'Additional scripts'
+* Copy the code from [here](https://github.com/alexblusg/shopify-bluport-select/blob/master/additional-script) and paste it in 'Additional scripts'
 ![](https://cdn.shopify.com/s/files/1/0121/2235/7822/files/Step8-1.jpg?v=1585222039)
 * Scroll to the bottom of the code and replace "contact@brand.com" with your business contact email 
 ![](https://cdn.shopify.com/s/files/1/0121/2235/7822/files/Step8-2.jpg?v=1585222039)
