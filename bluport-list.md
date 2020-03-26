@@ -1,4 +1,0 @@
-sadf`label {
-    display: inline-block;
-    width: 100%;
-  }`
