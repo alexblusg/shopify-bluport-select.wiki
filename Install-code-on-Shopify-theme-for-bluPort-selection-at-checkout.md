@@ -10,5 +10,5 @@
 * Go to https://github.com/alexblusg/shopify-bluport-select/blob/master/bluport-list
 * Copy and paste the entire code into the empty space of the **bluport-list** snippet
 ![](https://cdn.shopify.com/s/files/1/0121/2235/7822/files/Step2-2.jpg?v=1585208464)
-*Click 'Save'
+* Click 'Save'
 ![](https://cdn.shopify.com/s/files/1/0121/2235/7822/files/Step2-3.jpg?v=1585208465)
